@@ -1,0 +1,55 @@
+{
+  "name": "@smudgelink/engine",
+  "version": "0.1.0",
+  "description": "Ink animals that walk beside the pointer, and the pet file they live in.",
+  "type": "module",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./engine/load.mjs"
+    },
+    "./embed.js": "./embed.js",
+    "./engine/*": "./engine/*"
+  },
+  "unpkg": "embed.js",
+  "jsdelivr": "embed.js",
+  "files": [
+    "index.d.ts",
+    "engine/*.js",
+    "engine/load.mjs",
+    "embed.js",
+    "images",
+    "README.md"
+  ],
+  "sideEffects": true,
+  "scripts": {
+    "test": "node --test engine/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smudgelink/engine.git"
+  },
+  "homepage": "https://smudgel.com",
+  "bugs": {
+    "url": "https://github.com/smudgelink/engine/issues"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "canvas",
+    "cursor",
+    "pointer",
+    "animal",
+    "pet",
+    "gsap"
+  ],
+  "dependencies": {
+    "gsap": "^3.15.1"
+  },
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "access": "public"
+  }
+}
